@@ -1,8 +1,6 @@
 # AI Governance MCP
 
-<p align="center">
-  <img src="clawd.svg" alt="Gov'd — AI Governance MCP mascot" width="200" />
-</p>
+An open-source Model Context Protocol server that exposes governance rules to AI agents as structured context.
 
 <p align="center">
   <a href="https://github.com/Samrajtheailyceum/ai-governance-mcp"><img src="https://img.shields.io/badge/AI%20Governance-MCP-0A2540?style=for-the-badge&logo=openai&logoColor=white" alt="AI Governance MCP" /></a>
@@ -842,3 +840,13 @@ For any questions or tailored AI governance support, email **hello@theailyceum.c
 ## 📄 License
 
 MIT
+
+---
+
+## Author
+
+Built by [Samraj Matharu](https://samrajmatharu.com) — AI & media strategist, founder of [The AI Lyceum](https://theailyceum.com).
+
+[![Newsletter](https://img.shields.io/badge/Newsletter-The_AI_Lyceum-blue?style=flat&logo=linkedin)](https://www.linkedin.com/newsletters/the-ai-lyceum-7509283680289439745/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-samrajmatharu-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/samrajmatharu/)
+[![Website](https://img.shields.io/badge/Website-samrajmatharu.com-black)](https://samrajmatharu.com)
